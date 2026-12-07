@@ -3,6 +3,10 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Android / Gradle
+.gradle/
+local.properties
+
 # C extensions
 *.so
 
